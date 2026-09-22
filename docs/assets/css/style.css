@@ -624,3 +624,52 @@ footer {
     .about-grid { padding: 24px; }
     .form-row { grid-template-columns: 1fr; }
 }
+
+/* =========================================
+   AJUSTES DAS NOVAS IMAGENS
+   ========================================= */
+.hero-image {
+    object-position: center top;
+}
+
+.about-image {
+    min-height: 360px;
+    max-height: 460px;
+    object-position: center top;
+}
+
+.project-image {
+    object-position: center center;
+}
+
+
+/* =========================================
+   NAVEGAÇÃO POR ÂNCORAS
+   ========================================= */
+section[id] {
+    scroll-margin-top: 80px;
+}
+
+/* Melhor leitura em telas pequenas */
+@media (max-width: 768px) {
+    .nav-links {
+        display: flex;
+        gap: 14px;
+        overflow-x: auto;
+        max-width: 75%;
+        padding-bottom: 2px;
+    }
+
+    .nav-links a {
+        white-space: nowrap;
+        font-size: 13px;
+    }
+
+    .nav-container {
+        height: 70px;
+    }
+
+    .hero {
+        padding-top: 70px;
+    }
+}
