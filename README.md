@@ -26,6 +26,3 @@ O site foi organizado em uma única página (`index.html`) com navegação por s
 - Projetos
 - Contato
 
-## GitHub Pages
-
-O conteúdo publicado está dentro de `docs/`, deixando o projeto pronto para usar o GitHub Pages apontando a publicação para essa pasta.
